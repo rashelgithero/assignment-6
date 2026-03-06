@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link of tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- link of daisyUI -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+    <title>PeTro Forum</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-mulish font-black text-4xl">
+    <header class="container mx-auto mt-8 px-2">  
+        <nav class="navbar bg-base-100 shadow-sm">
+            <div class="navbar-start">
+                <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                <ul
+                    tabindex="-1"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                    <img class="cursor-pointer" title="home" src="images/Frame 2.svg" alt="">
+                    <img title="tooltip" class="cursor-pointer" class="" src="images/Frame 3.svg" alt="">
+                    <img title="people" class="cursor-pointer" src="images/Frame 4.svg" alt="">
+                    <img title="country" class="cursor-pointer" src="images/Frame 5.svg" alt="">
+                </ul>
+                </div>
+                <a class="btn btn-ghost font-black text-4xl">PeTro</a>
+            </div>
+            <div class="navbar-end gap-5">
+                <div class="hidden lg:flex gap-5 ">
+                    <img class="cursor-pointer" title="home" src="images/Frame 2.svg" alt="">
+                    <img title="tooltip" class="cursor-pointer" class="" src="images/Frame 3.svg" alt="">
+                    <img title="people" class="cursor-pointer" src="images/Frame 4.svg" alt="">
+                    <img title="country" class="cursor-pointer" src="images/Frame 5.svg" alt="">
+                </div>
+                <button  class="btn btn-info text-white rounded-3xl font-bold text-xl px-5 py-5">Sign In</button>
+            </div>
+        </nav>
+        <section class="bg-[url(/images/bgbanner.png)] bg-no-repeat bg-center bg-cover bg-[#12132D] rounded-xl p-10 lg:p-24 my-12 flex flex-col md:flex-row items-center space-x-10 space-y-10 lg:space-x-20 justify-center md:justify-between  text-center md:text-start">
+            <div class="flex-1">
+                <h1 class="font-black text-4xl md:text-4xl lg:text-5xl text-white leading-14 md:leading-12 lg:leading-16">Welcome to the <br>
+                     <span class="text-[#797DFC]">ReTro</span> Forum </h1>
+                <p class="font-medium text-lg md:text-sm lg:text-xl max-w-[500px] text-white my-5">Share your favorite opinion and win and wp forum coffee mug!</p>
+                <!-- search button -->
+                 <div class="bg-white w-full md:max-w-[400px] flex items-center p-1 justify-between rounded-3xl">
+                    <input id="search-text" class="max-w-[50%] lg:max-w-[70%] outline-none border-none pl-5 text-sm lg:text-lg" type="text" name="" id="" placeholder="search here anything">
+                    <button onclick="showCategory()" class="btn btn-info text-white rounded-3xl font-bold text-lg md:text-xl px-5 py-5">Search</button>
+                 </div>
+            </div>
+            <div class="bg-white rounded-lg p-4 md:p-8 flex flex-col justify-center w-full md:w-fit h-fit space-y-4 md:space-y-2">
+                <div class="flex justify-between gap-10 text-lg md:text-2xl font-medium text-[#12132DCC]">
+                    <h5>Registered users</h5>
+                    <p>01</p>
+                </div>
+                <div class="flex justify-between gap-10 text-sm md:text-2xl font-medium text-[#12132DCC]">
+                    <h5>Forums</h5>
+                    <p>05</p>
+                </div>
+                <div class="flex justify-between gap-10 text-sm md:text-2xl font-medium text-[#12132DCC]">
+                    <h5>Topics</h5>
+                    <p>01</p>
+                </div>
+                <div class="flex justify-between gap-10 text-sm md:text-2xl font-medium text-[#12132DCC]">
+                    <h5>Replies</h5>
+                    <p>03</p>
+                </div>
+            </div>
+        </section>
+    </header>
+    <main class="text-center container mx-auto px-2">
+        <section id="discuss" class="mb-24">
+            <h5 class="text-4xl font-black">Let's Discuss</h5>
+            <p class="text-[#12132D99] text-lg max-w-[600px] mx-auto font-normal mt-3 font-inter ">Yes, you can run unit tests and view the results directly within the app. The integrated testing features allow for a streamlined .</p>
+            <div class="flex gap-10 mt-10">
+                <div id="posts" class="w-2/3">
+
+                </div>
+                <div onclick="" id="show-title" class="bg-[#12132D0D] w-1/3 h-fit p-1 md:p-2 lg:p-5 rounded-lg">
+                   <div class="flex justify-between mb-4 gap-3">
+                        <h3 class="font-bold text-xl">Title</h3>
+                        <h5 class="font-normal text-sm w-fit">Mark as read (<span id="count">0</span>)</h5>
+                   </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-[#12132D] flex text-white text-start p-5 md:p-24 rounded-4xl items-center mb-24">
+            <div class="w-1/2 md:w-2/3 space-y-5 ">
+                <h2 class="font-black text-2xl md:text-4xl">Join Our Forum</h2>
+                <p class="text-lg font-normal">Share your favorite opinion and win and wp forum coffee mug! Yes, you can run unit tests and view the results directly within the app. </p>
+                <button  class="btn btn-info text-white rounded-3xl font-bold text-lg px-5 md:px-10 py-2 md:py-6 mt-4">Registered Now</button>
+            </div>
+            <div class="w-1/2 md:w-1/3">
+                <img src="images/joinforum.png" alt="">
+            </div>
+        </section>
+
+        <!-- latest posts -->
+         <section>
+            <h2 class="text-4xl font-black">Latest Posts</h2>
+            <p class="text-[#12132D99] text-lg max-w-[600px] mx-auto font-normal mt-3 font-inter ">Yes, you can run unit tests and view the results directly within the app. The integrated testing features allow for a streamlined .</p>
+            <div id="last-posts" class="flex flex-col md:flex-row flex-wrap lg:flex-nowrap gap-10 mt-10 items-center justify-center ">
+
+            </div>
+         </section>
+    </main>
+    <footer class="bg-[#30325E1A] flex flex-col justify-center items-center gap-5 mt-28 p-5 md:p-20">
+        <a class="btn btn-ghost font-black text-4xl">PeTro</a>
+        <p class="text-[#12132D99] text-lg max-w-[800px] mx-auto font-normal mt-3 font-inter text-center">Effective text posts often use simple language to quickly convey messages, making them a powerful tool for building a brand or fostering community conversation</p>
+        <div class="flex gap-10">
+            <img src="images/logo-fb-simple 2.png" alt="">
+            <img src="images/logo-twitter 2.png" alt="">
+            <img src="images/3.png" alt="">
+            <img src="images/4.png" alt="">
+        </div>
+        <div class="mt-5 md:mt-16 border-t-2 border-[#30325E1A] w-full pt-5 md:pt-10 text-center">
+            <a class="text-[#12132D80] font-light text-lg " href="">2026, All Rights Reserved.</a>
+        </div>
+    </footer>
+    <script src="js/allPosts.js"></script>
+    <script src="js/lastPost.js"></script>
+    <script src="js/showCategory.js"></script>
+    <script src="js/showPostDetails.js"></script>
+    <script src="js/showPostCategoryDetails.js"></script>
+</body>
+</html>
